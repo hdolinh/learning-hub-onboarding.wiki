@@ -54,5 +54,5 @@ This tells RStudio
 1. 
 
 ### Resources
-[How to Use Multiple Git Configs on One Computer](https://www.freecodecamp.org/news/how-to-handle-multiple-git-configurations-in-one-machine/)
+[How to Use Multiple Git Configs on One Computer](https://www.freecodecamp.org/news/how-to-handle-multiple-git-configurations-in-one-machine/) <br>
 [MEDS Installation: MacOS](https://ucsb-meds.github.io/meds-install-mac.html)
