@@ -1,5 +1,3 @@
-# Using GitHub Enterprise & GitHub w/ different GitHub accounts in the same RStudio
-
 ## The Big Idea
 * You have **two** GitHub accounts - one associated with a work email address and one associated with a personal email address 
     * :office: Your work email address was used to create a **GitHub Enterprise** account
