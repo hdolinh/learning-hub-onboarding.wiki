@@ -52,3 +52,7 @@ This tells RStudio
 
 ### HTTPS Workflow with (after set-up)
 1. 
+
+### Resources
+[How to Use Multiple Git Configs on One Computer](https://www.freecodecamp.org/news/how-to-handle-multiple-git-configurations-in-one-machine/)
+[MEDS Installation: MacOS](https://ucsb-meds.github.io/meds-install-mac.html)
