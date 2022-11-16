@@ -1,8 +1,10 @@
 # Table of Contents
 
 * [Home][home]
+* Learning Hub Modules
 * Workflows
     * [Using GitHub Enterprise & GitHub with different GitHub accounts in the same RStudio][multiple-github-accounts]
+
 
 
 
