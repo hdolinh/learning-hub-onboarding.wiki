@@ -1,9 +1,8 @@
 # Table of Contents
 
 * [Home][home]
-
-
-
+* Workflows
+    * [Using GitHub Enterprise & GitHub with different GitHub accounts in the same RStudio][multiple-github-accounts]
 
 
 
@@ -14,3 +13,4 @@
 
 
 [home]: https://github.com/hdolinh/learning-hub-onboarding/wiki
+[multiple-github-accounts]: https://github.com/hdolinh/learning-hub-onboarding/wiki/Workflow:--Using-GitHub-Enterprise-&-GitHub-w--different-GitHub-accounts-in-the-same-RStudio
