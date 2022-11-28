@@ -1,4 +1,4 @@
-**Note** 
+## Currently on Website 
 Currently, the website has three types of resources
 - Science Communication
 - Data Science
@@ -18,10 +18,11 @@ The Data Science "card" is titled Learning Hub Curriculum and contains the follo
 
 ## Website changes
 - Call them Data Science Resources instead of Learning Hub resources. Under the LH umbrella, we have Sci Comm, DS, and WG resources
-- 
+- Define how we want this to be presented on the website
 
 ## EDS Resources for Learning Hub Website
 
+Slowly build our resource portfolio under these titles or others
 - Blog
 - Presentations
 - Lessons
