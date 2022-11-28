@@ -11,14 +11,18 @@ The Data Science "card" is titled Learning Hub Curriculum and contains the follo
 |Catalouge of All Training material| Links to books of all past workshops |[Learning Hub website](https://learning.nceas.ucsb.edu/)|
 |Reproducible Research in R | Links to OHI book for 2 day workshop | [OHI Data Science Training](http://ohi-science.org/data-science-training/)|
 |Reproducible Research Techniques for Synthesis | Link to 5-day course book on Nov 2021| [Book material](https://learning.nceas.ucsb.edu/2021-11-RRCourse/)|
-|Artic Data Center Training| Link to most recent material for ADC 5-day workshop (Feb 2022)| [Book material](https://learning.nceas.ucsb.edu/2022-02-arctic/index.html#reproducible-research-techniques-for-synthesis)|
+|Arctic Data Center Training| Link to most recent material for ADC 5-day workshop (Feb 2022)| [Book material](https://learning.nceas.ucsb.edu/2022-02-arctic/index.html#reproducible-research-techniques-for-synthesis)|
 |Open Science for Synthesis | Three-week course material, link to all lessons | [OSS-2017 lessons](https://nceas.github.io/oss-2017/lessons.html)|
 |Data Management Skillbuilding Hub | Link to DataONE data management material| DataONE [open educational resources](https://dataoneorg.github.io/Education/)|
 
 
-
-
+## Website changes
+- Call them Data Science Resources instead of Learning Hub resources. Under the LH umbrella, we have Sci Comm, DS, and WG resources
+- 
 
 ## EDS Resources for Learning Hub Website
 
-- 
+- Blog
+- Presentations
+- Lessons
+- Past workshops training material
