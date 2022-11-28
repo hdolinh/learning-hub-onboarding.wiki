@@ -2,6 +2,7 @@
 
 * [Home][home]
 * Learning Hub Modules
+* [EDS Resources](https://github.com/hdolinh/learning-hub-onboarding/wiki/EDS-Resources)
 * Workflows
     * [Using GitHub Enterprise & GitHub with different GitHub accounts in the same RStudio][multiple-github-accounts]
 
