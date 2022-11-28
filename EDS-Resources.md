@@ -19,6 +19,8 @@ The Data Science "card" is titled Learning Hub Curriculum and contains the follo
 ## Website changes
 - Call them Data Science Resources instead of Learning Hub resources. Under the LH umbrella, we have Sci Comm, DS, and WG resources
 - Define how we want this to be presented on the website
+- **IDEA:** Have all resources (including Sci Comm) hosted on the LH GitHub page. This way, we have a centralized place with resources which is easier to maintain. Also makes it easier to promote and be clear on the NCEAS website. 
+
 
 ## EDS Resources for Learning Hub Website
 
