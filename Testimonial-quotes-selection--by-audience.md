@@ -9,7 +9,7 @@
 
 - "I have continued to work in R Studio as I believe that R Markdown and Shiny (and related plugins) will be increasingly valuable for communicating [Arctic social] scientific insights in the form of user-interactive data artifacts."
 
-- **Name:* Mike Sousa
+- **Name:** Mike Sousa
 - **Title:** Graduate Student
 - **Affiliation:** The University of Minnesota - Department of Soil, Water, and Climate.
 - **Course:** ADC coreR 2019
