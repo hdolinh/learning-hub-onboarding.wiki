@@ -18,7 +18,7 @@
 
 
 
-- **Name:* 
+- **Name:**
 - **Title:** 
 - **Affiliation:** 
 - **Course:** 
